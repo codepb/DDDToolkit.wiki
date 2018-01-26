@@ -1,5 +1,3 @@
-# DDDToolkit.Core
-
 The core library provides the fundamental building blocks for domain driven design:
 
 ### ValueObject
